@@ -1,6 +1,6 @@
 ## Hi, I'm Jerome 👋
 
-Computer science student at 42 Paris. Interested in web dev (React, TypeScript), embedded (C/C++), Apple (Swift), home automation, 3D printing, and tinkering with old hardware (Kindle, Kinect, PSP...). Currently learning Rust.
+Computer science student at 42 Paris. Interested in web dev (React, TypeScript), embedded (C/C++), Apple (Swift), home automation, finance, ML, 3D printing, and tinkering with old hardware (Kindle, Kinect, PSP...). Currently learning Rust.
 
 > [!IMPORTANT]
 > 📌 I'm looking for an internship. Feel free to reach out at `internship@jebrg.com`.
